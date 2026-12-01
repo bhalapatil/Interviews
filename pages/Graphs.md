@@ -1,10 +1,86 @@
 # Introduction
-	- A tree is actually a type of graph, but not all graphs are trees. A tree is a connected graph without cycles
-	- #+BEGIN_IMPORTANT
-	  Graphs can be ither directed or undirected, While directed edges are like one-way street, undirected edges are like two-way street
-	  A graph might consist of multiple isolated subgraphs. If there is a path between every pair of vertices, it is called a "connected graph"
-	  The graph can also have cycles (or not). An ``acyclic graph` is one without cycles
-	  #+END_IMPORTANT
+	- Give some examples of real world in which graphs are used? #card
+		- What is the fastest way to go from Hyderabad to Los Angeles
+		- What are the dependencies of a project before a task can be started?
+		-
+	- What is a Graph? #card
+		- A graph is a pair (V, E) where V is a set of nodes, called vertices and E is a collection of pair of Vertices, called edges
+		- Vertices and Edges are positions and store elements
+	- What is a directed edge? #card
+		- It is an ordered pair of verices (u, v)
+		- First vertex `u` is the origin
+		- second vertex `v is the destination`
+		- Example One way road traffic
+	- What is an undirected edge? #card
+		- It is an unordered pair of vertices
+	- What is a directed graph? #card
+		- In a directed graph All edges are directed
+		- Example  route network
+	- What is an undirected graph? #card
+		- In this graph All edges are undirected. Example of flight network
+	- What are adjacent vertices? #card
+		- When an edge connects to vertices The vertices are said to be adjacent to each other. Then the edge is incident upon both the vertices
+	- What is the degree of a vertex? #card
+		- The degree of a vertex is the number of edges incident upon it
+	- What is a sub graph?
+		- A subgraph is a Subset of graph edges With associated vertices that form a graph
+	- What is a path in a graph?
+		- The path in a Is the sequence of adjacent vertices. A simple Is a path with no repeated vertices. The cycle is a In which the first and the last vertex are the same. Simple cycle Is a cy With no repeated vertices or edges Except the first and the last vertex
+	- What is a connected graph?
+		- A graph is connect If there is a path From every vertex to every other vertex
+		- A graph is not connected Then it consists of a set of connected components
+		- Connected graph example
+		- ```text
+		  ( A )-----------( B )
+		          |               |
+		          |               |
+		          |               |
+		        ( C )-----------( D )
+		          \             /
+		           \           /
+		            \         /
+		               ( E )
+		  ```
+		- A graph with connected components
+		- ```text
+		  Component 1                  Component 2
+		    ================             ================
+		      ( A )---( B )                 ( D )---( E )
+		        |                             |
+		        |                             |
+		      ( C )                         ( F )
+		  ```
+	- What is a directed acyclic graph (DAG)?
+		- A directed acyclic graph (DAG) Is a directed graph with no cycles
+		-
+	- Is tree are actually a type of graph? #card
+		- A tree is actually a type of graph, but not all graphs are trees. A tree is a connected graph without cycles
+		- #+BEGIN_IMPORTANT
+		  Graphs can be ither directed or undirected, While directed edges are like one-way street, undirected edges are like two-way street
+		  A graph might consist of multiple isolated subgraphs. If there is a path between every pair of vertices, it is called a "connected graph"
+		  The graph can also have cycles (or not). An ``acyclic graph` is one without cycles
+		  #+END_IMPORTANT
+	- What is a forest? Presenter
+		- A forest is a disjoint set of trees
+	- What is a spanning tree?
+		- A spanning tree of a connected graph Is a sub graph That contains all of that graphs vertices And is a single tree
+		- A spanning forest Of a graph Is the union Of spanning trees Of its connected components
+	- What is a bipartite graph?
+		- A bipartite graph Is a graph Whose verdict is Can be divided into Two sets Such that all edges connect a vertex In one set with the vertex in another set
+		-
+		- A brilliant and simple way to check if any given graph is bipartite is the **2-Coloring Rule**:
+		- > A graph is bipartite if and only if you can color its nodes using only **two colors** (e.g., Red and Blue) such that no two adjacent nodes (nodes sharing an edge) have the same color.
+	- What is a weighted graph?
+		- In weighted graphs Integers or weights are assigned to each edge to represent something. This could be distances or costs or some other parameter
+		- Directed weighted graphs are sometimes called network
+		-
+	- What are complete graphs?
+		- Graphs with all edges present are called complete graphs
+	- What are sparse graphs Question
+		- Graphs with relatively few edges car call sparse graphs. Generally it is (edges > |v|log|v|)
+	- What are dense graphs? #card
+		- Graphs with relatively few possible edges missing are called dense graphs
+		-
 - # graph representation
 	- ## Adjacency list
 		- Every vertex(or node) stores a list of adjacent vertices. It an undirected graph an edge like (a, b) would be stored twice: once in a's adjacent vertices and once in b's adjacent vertices

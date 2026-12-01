@@ -33,12 +33,32 @@
 	- [[python - conditionals and looping]]
 	- [[python::Tuples]]
 	- [[python::unpacking iterables]]
+	- [[python::Comprehensions]]
+	- [[python::Iterables and Iterators]]
+	- [[python::Generators]]
+	- [[python::round function]]
+	- [[python::sorted and other function]]
+	- [[python::higher order functions]]
+	- [[python::closures]]
+	- [[python::sets]]
+	- [[python::context managers]]
 	- [[python::OOPS Basics]]
+	- [[python::OOPS Basics 2]]
+	- [[python::OOPS Dunder methods]]
+	- [[python::OOPS Properties]]
+	- [[python:lamda function and functional programming]]
 	- [[python::OOPS Inheritance]]
 	- [[python::OOPS Polymorphism]]
 	- [[python::Exception handling]]
-	-
+	- [[python pytz library]]
+	- [[python::Rest APIs]]
+	- [[python::argparser]]
+	- [[python::csv module]]
+	- [[python::logging]]
+	- [[python::pathlib]]
+	- [[python::unittest]]
 	- [[Parked problems]]
+	- [[exporting]]
 	-
 - # Database Design and programming
 	- For learning purpose we will create an App that manages todo list - Similar to the Todoist app that you are using
@@ -70,4 +90,6 @@
 	-
 - ## Patterns
 	- [[Two Pointer]]
-	-
+-
+- [[7 step methodology for solving interview questions]]
+-

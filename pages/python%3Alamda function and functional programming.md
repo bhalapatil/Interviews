@@ -1,0 +1,11 @@
+- What are lambda function? #card
+	- lambda functions are just functions. they are not defined using a `def` and block of code
+	- its an expression that returns a function object.
+	- Python does not create a symbol or a name for the function but returns the function object
+	- We can assign it to a variable or pass it as an argument.
+	- They are also called anonymous functions and are very simple function.
+	- lambda functions have no code block.
+- How to define a lambda function? #card
+	- ![image.png](../assets/image_1790264108811_0.png){:height 389, :width 649}
+	- The function parameters can include * or ** etc
+-

@@ -1,5 +1,11 @@
 - What is a set in python? #card
   id:: 6a80a8ac-4d89-4864-8a10-7875ef17f378
+  card-last-interval:: 4
+  card-repeats:: 1
+  card-ease-factor:: 2.6
+  card-next-schedule:: 2026-08-28T14:09:00.326Z
+  card-last-reviewed:: 2026-08-24T14:09:00.327Z
+  card-last-score:: 5
 	- A set is an unordered collection of Unique elements with zero or more elements present with the following attributes
 - How to create sets in python? #card
   id:: 6a80a911-a1d6-4ec6-89f7-a6e50ee5be0a
@@ -32,6 +38,12 @@
 -
 - Name some typical uses of Python sets? #card
   id:: 6a7da7a7-9183-4087-8e42-1b7498516df6
+  card-last-interval:: -1
+  card-repeats:: 1
+  card-ease-factor:: 2.5
+  card-next-schedule:: 2026-08-24T18:30:00.000Z
+  card-last-reviewed:: 2026-08-24T14:10:00.454Z
+  card-last-score:: 1
 	- Sets are used to :
 	  o Remove the duplicate elements, inturn allowing us to find the unique elements.
 	  o Compare two iterables for common elements or difference.
@@ -39,6 +51,12 @@
 - # Characteristics of sets
 - What kinds of elements can be added to a set in python? #card
   id:: 6a82d9c8-7987-4045-bc3d-fde9698da372
+  card-last-interval:: 4
+  card-repeats:: 1
+  card-ease-factor:: 2.36
+  card-next-schedule:: 2026-08-28T14:09:44.970Z
+  card-last-reviewed:: 2026-08-24T14:09:44.970Z
+  card-last-score:: 3
 	- Elements are unique – does not support repeated elements.
 	- Elements should be hashable. Hashing is a mechanism to convert the given element into an integer.
 	- An object is hashable if it has a hash value which never changes during its lifetime (it needs a __hash__() method).
@@ -97,6 +115,12 @@
 	-
 	- How to concatenate elements in two set? #card
 	  id:: 6a82dd38-a71b-4d6a-915c-97b1087db370
+	  card-last-interval:: 4
+	  card-repeats:: 1
+	  card-ease-factor:: 2.36
+	  card-next-schedule:: 2026-08-28T14:09:55.094Z
+	  card-last-reviewed:: 2026-08-24T14:09:55.094Z
+	  card-last-score:: 3
 		- Concatenation (|=) operator can be used to combine two sets together, results
 		  in a set that contains items of the two sets.
 		- ```python
@@ -210,6 +234,12 @@
 - # remove
 - How to remove an item in a set? #card
   id:: 6a7da7a7-69c3-40f2-b7f8-07ed6459e868
+  card-last-interval:: -1
+  card-repeats:: 1
+  card-ease-factor:: 2.5
+  card-next-schedule:: 2026-08-24T18:30:00.000Z
+  card-last-reviewed:: 2026-08-24T14:10:04.390Z
+  card-last-score:: 1
 	- `s.remove(elem)`
 	- Removes the specified item in a set. If the item to remove does not exist, remove() will raise an error.
 -

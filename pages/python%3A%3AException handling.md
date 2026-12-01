@@ -17,6 +17,7 @@
 	- ![image.png](../assets/image_1787487330399_0.png){:height 365, :width 569}
 - Name some commonly encountered exception? #card #python-exception
   id:: 6a8ae463-8f08-44dd-93aa-10d4600ffed0
+  collapsed:: true
 	- Syntax Error
 	- ZeroDivisionError
 	- IndexError
@@ -51,7 +52,7 @@
 	  except <exception_type1> as ex:
 	    #code
 	  except <exception_type2> as ex:
-	    #coce
+	    #code
 	  ```
 	- In the code above the ex is the exception object.
 - What will the below code do? 
@@ -63,7 +64,7 @@
     c = a/ b
   except ZeroDivisionError as ex:
     print("Division by Zero occurred")
-    raise
+    raise ValueError("My exception")
   ```
   #card #python-exception
 	- this will raise the exception again. Since the exception type is not specified it will re raise the original exception that resulted in that block of code being executed

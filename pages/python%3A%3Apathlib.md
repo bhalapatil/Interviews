@@ -1,0 +1,5 @@
+- What is the pathlib library?
+	- It is the python library for providing OS agnostic path features
+	- Ex in unix the `/` is used and in windows the `\` is used. Path library provides a platform agnostic features
+	- The documentation for the pathlib library is available at
+-

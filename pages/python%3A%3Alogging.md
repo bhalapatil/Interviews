@@ -1,0 +1,51 @@
+- What is a logger? #card
+	- Its a python object that takes an input and creates a LogRecord which is another python object
+	- Serializes the LogRecord and write the output to something
+	- Often the serialization is to a string, it can also be a structured string such as json
+	- It can be Avro , Protobu , BSON, any object that can be sent to a receiver
+- What is a log record
+	- Has two parts -
+		- user provided data
+			- log level which are DEBUG , INFO , WARNING , ERROR and CRITICAL. These are numerical values with string representations
+			- Some message
+			- additional data which is a dictionary
+		- System provided
+			- date/time of the log record
+			- module name/ path/filename
+			- line number
+			- exception info/stack trace
+			- process id, thread id
+			- These are available as attributes of the log record object
+- How does log get created?
+	- `logger.warning("some message ", extra = {"key1":"value1...})`
+	- The logger is old style and does not support the f strings. It supports the old style printf kind of statement
+		- ```
+		  logger.warning("msg :%s , %.2f" , "test", 100.3)
+		  ```
+	- Using the above the interpolation is deferred
+- What is an anatomy of a logger?
+	- It is a python object built from a class in the python logging library
+	- logger receives a log request , creates a log record, transforms and sends that some targe
+- What predefined targets are available?
+	- streams - console , stderr , stdout
+	- files (including rotating files - including time based rotation)
+	- email
+	- HTTP calls - call an API
+	- Sockets including UDP sockets
+	- Unix syslog or windows event logs
+	- Queues (to offload log processing to another thread for example)
+	- #+BEGIN_IMPORTANT
+	  The above are called the handlers. The handlers do the serialization of the data
+	  #+END_IMPORTANT
+- What is a handler?
+	- The logger can be assigned handlers. The handler will take the log record, transform it and send it to the targe
+		- FileHandler will send it to a file. The filename is specified as the configuration of the handler
+		- stream can be stderr/stdout
+		- custom handlers are advanced but not needed
+- What are formatter?
+	- these transform the data to be written
+	- built-in string formatter that uses string interpolation to generate a string
+	- It can be use to serialize to json object
+	- The formatter is attached to the handler
+	-
+	-

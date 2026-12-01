@@ -1,0 +1,8 @@
+- What is the functionality of the sorted function? #card
+	- The sorted function takes and iterable and sorts it provided that the operations for less than `__lt__` and greater than `__gt__` and equal `__eq__` are defined for that type
+	- for builtin types such as number and floats, the comparion and equal methods are predefined
+	- By default sorts in ascending order. Specify the `reverse=True` keyword argument to sort it in descending order
+	- Sorted function always returns a new list irrespective of the input iterable. The input iterable is never modified
+- How are strings sorted in python? #card
+	- ![image.png](../assets/image_1790507235720_0.png){:height 413, :width 549}
+	-

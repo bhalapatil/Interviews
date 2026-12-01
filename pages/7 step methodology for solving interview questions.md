@@ -1,0 +1,57 @@
+- Skills needed
+	- Analytical skills and understand the problem
+	- Coding skills
+	- Technical skills
+	- Communication skills
+- Arrays
+- stacks
+	- Queues
+	- Linked Lists
+	- Hash Tables
+	- Sorting
+	- Tries
+	- Graphs
+	- BST
+	- Priority Queue
+	- BFS/DFS
+	- Minimum spanning tree
+	- Dynamic programming
+	- Memoization
+	- Pattern Search
+	- Greedy Algorithms
+	-
+	-
+- ** Every problem is hding a structual signal. Once you identify the signal, the algorithm almost selects idself
+- ![image.png](../assets/image_1789492782659_0.png)
+- ![image.png](../assets/image_1789492812060_0.png)
+- Step1 : Practise on paper. Try without any IDE and pseducode
+- Checklist
+- If you make a mistake, what is your thought process that you used to arrive at you solution
+- Identify any patterns.
+- Understand the question and repeat it back to help build the understanding
+- Use the SLANT Technique
+	- S : Sit up
+	- L : Look and give eye contact
+	- A:L Ask and Answer Questions
+	- N: Note take
+	- T: Track the speakder
+- What things should be ask and clarify. this will help to understand the problem
+	- ![image.png](../assets/image_1789493919935_0.png)
+- Draw a specific and sufficiently large example
+- Design and Algorithm and optimize
+- ![image.png](../assets/image_1789494111556_0.png)
+- ![image.png](../assets/image_1789642702287_0.png)
+- ![image.png](../assets/image_1789643179388_0.png)
+- ![image.png](../assets/image_1789643322189_0.png)
+- ![image.png](../assets/image_1789644668064_0.png)
+- ![image.png](../assets/image_1789644880967_0.png)
+- If you hear complement , duplicate , frequency , have I seen this before  think about Hashmaps or dictionaries in python. Fast lookup is the pattern
+-
+-
+-
+- Two pointer patterns
+- ![image.png](../assets/image_1789739996243_0.png)
+- If the array is not sorted, then sort it. Sometimes doing it from right to left
+-
+- # Max water pointer problem
+	-
