@@ -2,8 +2,14 @@
 	- Give some examples of real world in which graphs are used? #card
 		- What is the fastest way to go from Hyderabad to Los Angeles
 		- What are the dependencies of a project before a task can be started?
-		-
+	-
 	- What is a Graph? #card
+	  card-last-interval:: 4
+	  card-repeats:: 1
+	  card-ease-factor:: 2.36
+	  card-next-schedule:: 2026-12-06T00:59:14.092Z
+	  card-last-reviewed:: 2026-12-02T00:59:14.092Z
+	  card-last-score:: 3
 		- A graph is a pair (V, E) where V is a set of nodes, called vertices and E is a collection of pair of Vertices, called edges
 		- Vertices and Edges are positions and store elements
 	- What is a directed edge? #card
@@ -19,15 +25,21 @@
 	- What is an undirected graph? #card
 		- In this graph All edges are undirected. Example of flight network
 	- What are adjacent vertices? #card
+	  card-last-interval:: 4
+	  card-repeats:: 1
+	  card-ease-factor:: 2.36
+	  card-next-schedule:: 2026-12-06T00:59:01.193Z
+	  card-last-reviewed:: 2026-12-02T00:59:01.194Z
+	  card-last-score:: 3
 		- When an edge connects to vertices The vertices are said to be adjacent to each other. Then the edge is incident upon both the vertices
 	- What is the degree of a vertex? #card
 		- The degree of a vertex is the number of edges incident upon it
 	- What is a sub graph?
 		- A subgraph is a Subset of graph edges With associated vertices that form a graph
 	- What is a path in a graph?
-		- The path in a Is the sequence of adjacent vertices. A simple Is a path with no repeated vertices. The cycle is a In which the first and the last vertex are the same. Simple cycle Is a cy With no repeated vertices or edges Except the first and the last vertex
+		- The path in a graph is the sequence of adjacent vertices. A simple path is a path with no repeated vertices. The cycle is a path in which the first and the last vertex are the same. Simple cycle Is a cy With no repeated vertices or edges Except the first and the last vertex
 	- What is a connected graph?
-		- A graph is connect If there is a path From every vertex to every other vertex
+		- A graph is said to be connected If there is a path from every vertex to every other vertex
 		- A graph is not connected Then it consists of a set of connected components
 		- Connected graph example
 		- ```text
@@ -56,7 +68,7 @@
 	- Is tree are actually a type of graph? #card
 		- A tree is actually a type of graph, but not all graphs are trees. A tree is a connected graph without cycles
 		- #+BEGIN_IMPORTANT
-		  Graphs can be ither directed or undirected, While directed edges are like one-way street, undirected edges are like two-way street
+		  Graphs can be either directed or undirected, While directed edges are like one-way street, undirected edges are like two-way street
 		  A graph might consist of multiple isolated subgraphs. If there is a path between every pair of vertices, it is called a "connected graph"
 		  The graph can also have cycles (or not). An ``acyclic graph` is one without cycles
 		  #+END_IMPORTANT
@@ -82,10 +94,20 @@
 		- Graphs with relatively few possible edges missing are called dense graphs
 		-
 - # graph representation
+	- What are the different Abstract datatypes used to represent the graphs? #card
+		- there are 3 methods to represent the graphs
+			- Adjacency matrix
+			- Adjacency list
+			- Adjacency set
+			-
 	- ## Adjacency list
-		- Every vertex(or node) stores a list of adjacent vertices. It an undirected graph an edge like (a, b) would be stored twice: once in a's adjacent vertices and once in b's adjacent vertices
-		- A simple definition for a graph node could look essentially the same as tree node
-		- Represent the graph below as an adjacency list:
+		- What is an adjacency list representation? #card
+			- Every vertex(or node) stores a list of adjacent vertices. It an undirected graph an edge like (a, b) would be stored twice: once in a's adjacent vertices and once in b's adjacent vertices
+			- The total number of lists will be equal to the total number of nodes
+		- What ae some of the advantage and disadvantage of using adjacency list? #card
+			- Advantage is that to read the edges for a node is a simple traversal of the list. In the Adjacency matrix every bit for that node's row must be inspected to find the edge
+			- The disadvantage of adjacency matrix is that some operations like deleting a node is complex. To delete a node all the lists for other nodes must be checked to delete the node and then data for that node itself must be deleted
+		- Represent the graph below as an adjacency list: #card #exercise
 		- {{renderer :drawio, 1784476012979.svg}}
 		- Represent the above graph in python? #card
 		  id:: 6a5cf173-7bd6-4843-a089-c6bcb0491b21
@@ -148,19 +170,51 @@
 		  Although this is little bit more compact, it is not clean and intuitive. The preference is to use classes. However, some problems might use representations other than classes
 		  #+END_NOTE
 	- ## Adjacency Matrices
-		- An adjacency matrix is an NxN boolean matrix (where N is the number of Nodes). Where a true value at matrix[i][j] indicates an edge from node i to node j (You can also use an integer matrix with 0s and 1s)
-		- In an undirected graph, an adjacency matrix will be symmetric. In a directed graph, it will not (necessarily) be.
-		- ||0|1|2|3|
-		  |--|--|--|--|--|
-		  |0|0|1|0|0|
-		  |1|0|0|1|0|
-		  |2|1|0|0|0|
-		  |3|0|0|1|0|
-	- #+BEGIN_IMPORTANT
-	  
-	  The same graph algorithms that are used on adjacency lists (breadth-first search etc) can be performed with adjacency matrices, but they may be somewhat less efficient. In the adjacency list represented, you can easily iterate through the neighbours of a node. In the adjacency matrix representation, you will need to iterate through all the nodes to identify a node's neighbours
-	  
-	  #+END_IMPORTANT
+		- What is an Adjacency matrix representation? How is an undirected graph represented vs a directed graph ?#card
+			- An adjacency matrix is an NxN boolean matrix (where N is the number of Nodes). Where a true value at matrix[i][j] indicates an edge from node i to node j (You can also use an integer matrix with 0s and 1s)
+			- In an undirected graph the the bit for u ->v and v->u are both set. In a directed graph only the bit from u ->v is set if there is a edge between u to v
+			- We can also assume that there is an edge from a vertex to itself. So u -> u is set to one
+			- #+BEGIN_TIP
+			  In an undirected graph, an adjacency matrix will be symmetric. In a directed graph, it will not (necessarily) be.
+			   |  | 0 | 1 | 2 | 3 |
+			      | --- | --- | --- | --- | --- |
+			      | 0 | 0 | 1 | 0 | 0 |
+			      | 1 | 0 | 0 | 1 | 0 |
+			      | 2 | 1 | 0 | 0 | 0 |
+			      | 3 | 0 | 0 | 1 | 0 |
+			  
+			  #+END_TIP
+		- Conceptually how to represent a graph using Adjacency matrix? #card
+			- To be able to create the Adjacency matrix, we need number of vertices V , number of edges E and the source and destination for each edge (interconnections). Conceptually it can be represented as
+			- ```python
+			  
+			  class AdjacenyMatrix:
+			    V : int #vertices
+			    E : int #edges
+			    edges: list[int][int]
+			  ```
+			- Excercise: Write a program to create a adjacency matrix for the below graph #exercise
+				- {{renderer :drawio, 1796173500859.svg}}
+			- What are good use cases to represent a graph using adjacency matrix? #card
+				- Adjacency matrix is good when the graphs are dense. The matrix requires $V^2$ number of bits of storage and $O(V^2)$ time for initialization. Good to use when the number of edges is closer to $V^2$. If the graph is sparse then reading the graph dominates the runtime of the algorithm
+				-
+				-
+		- #+BEGIN_IMPORTANT
+		  
+		  The same graph algorithms that are used on adjacency lists (breadth-first search etc) can be performed with adjacency matrices, but they may be somewhat less efficient. In the adjacency list represented, you can easily iterate through the neighbours of a node. In the adjacency matrix representation, you will need to iterate through all the nodes to identify a node's neighbours
+		  
+		  #+END_IMPORTANT
+	- ## Adjacency Set
+		- What is the adjacency set representation of Graphs? #card
+			- This is similar to the adjacency set, except that the Disjoint set [Union-Find] is used to represent instead of the list
+	- # comparison between different representations
+		- Give a comparison between different representations w.r.t to Space and runtime complexity of checking the edges? #card
+			- |Representation|Space|Checking edge between v and w|Iterating over edges incident to v?|
+			  |--|--|--|--|
+			  |List of Edge|E|E|E|
+			  |Adjacency Matrix|$V^2$|1 |V|
+			  |Adjacency List|E + V|Degree(v)|Degree(v)|
+			  |Adjacency Set|E + V|log(Degree(v))|Degree(v)|
 - # Graph Search
 	- ## Depth First search
 		- Start at the root (or another abitrary seleced node) and explore each branch completely before moving on to the next brach. That is, we go deep first (hence the name depth-first search) before we go wide
@@ -200,6 +254,15 @@
 		- #+BEGIN_PINNED
 		  How to implement the bidrectional search? Is it done using different theards to ensure parallel execution ??
 		  #+END_PINNED
+	- ## Topological sort
+		- What is topological sort? #card
+			- Topological sort is an ordering of vertices in a directed acyclic graph (DAG) in which each node comes before all nodes to which it has outgoing edges
+		- Write the algorithm for the topological sort? #card
+		- Review the video for the topological sort? #card
+			- {{video https://www.youtube.com/watch?v=5lZ0iJMrUMk}}
+			-
+			- {{video https://www.youtube.com/watch?v=73sneFXuTEg}}
+			-
 - # Exercies
 	- **Build Order** :  You are given a list of projects and a list of dependencies (which is a lit of pairs of projects, where  the second project is dependent on the first project). All of a project's dependencies must be built before the project is built. Find a build order that will allow the projects to be built. If there is no valid build order, return an error.
 		- input
