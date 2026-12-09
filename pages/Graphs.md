@@ -262,7 +262,11 @@
 			- {{video https://www.youtube.com/watch?v=5lZ0iJMrUMk}}
 			-
 			- {{video https://www.youtube.com/watch?v=73sneFXuTEg}}
-			-
+	- ## Shortest paths
+		- {{video https://www.youtube.com/watch?v=ZUFQfFaU-8U}}
+		- {{video https://www.youtube.com/watch?v=rp1SMw7HSO8}}
+		- {{video https://www.youtube.com/watch?v=0vVofAhAYjc}}
+		-
 - # Exercies
 	- **Build Order** :  You are given a list of projects and a list of dependencies (which is a lit of pairs of projects, where  the second project is dependent on the first project). All of a project's dependencies must be built before the project is built. Find a build order that will allow the projects to be built. If there is no valid build order, return an error.
 		- input
